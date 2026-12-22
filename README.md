@@ -1,5 +1,9 @@
 # Concrete Mixer Drum Optimizer
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://concrete-mixer-optimizer-dmfsgytweoo6kqpwxmbfpu.streamlit.app/)
+
+**Live Demo:** [concrete-mixer-optimizer-dmfsgytweoo6kqpwxmbfpu.streamlit.app](https://concrete-mixer-optimizer-dmfsgytweoo6kqpwxmbfpu.streamlit.app/)
+
 A vectorized 2D Discrete Element Method (DEM) particle physics simulation and parallel parameter optimizer for finding the drum rotation speed, tilt angle, lifting blade count, and blade pitch angle that achieve the fastest, most homogeneous concrete mix.
 
 ## Physics Model (`mixer_sim.py`)
